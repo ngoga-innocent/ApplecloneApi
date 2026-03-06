@@ -86,19 +86,19 @@ DATABASES = {
         'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.mysql',  # or 'django.db.backends.pymysql' if using PyMySQL
-        'NAME': 'umuzylvc_appleclone',
-        'USER': 'umuzylvc_admin',
-        'PASSWORD': 'Ngoga@1patrick',
-        'HOST': 'localhost',  # or your DB host
-        'PORT': '3306',       # default MySQL port
-        'OPTIONS': {
-            'init_command': "SET sql_mode='STRICT_TRANS_TABLES'",
-        },
-    }
-}
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'django.db.backends.mysql',  # or 'django.db.backends.pymysql' if using PyMySQL
+#         'NAME': 'umuzylvc_appleclone',
+#         'USER': 'umuzylvc_admin',
+#         'PASSWORD': 'Ngoga@1patrick',
+#         'HOST': 'localhost',  # or your DB host
+#         'PORT': '3306',       # default MySQL port
+#         'OPTIONS': {
+#             'init_command': "SET sql_mode='STRICT_TRANS_TABLES'",
+#         },
+#     }
+# }
 
 # Password validation
 # https://docs.djangoproject.com/en/6.0/ref/settings/#auth-password-validators
